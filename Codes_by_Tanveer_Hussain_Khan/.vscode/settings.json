@@ -1,0 +1,15 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-21",
+            "path": "C:\\Program Files\\OpenJDK\\openjdk-21.0.10+5", 
+            "default": true
+        }
+    ],
+    "files.exclude": {
+        "**/*.class": true,
+        "bin/": true
+    }
+}
